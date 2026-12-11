@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="blue">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lana: Personal Site</title>
+  <meta name="description" content="Lana's personal website: about me, projects and contact.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Decorative background layers -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__burst"></div>
+    <div class="bg__dots"></div>
+    <svg class="bg__ink bg__ink--1" viewBox="0 0 200 200"><path d="M42 30c22-14 40 8 58-4s30-22 48-6 4 34 18 46 30 26 10 44-38 6-50 24-14 40-38 30-12-30-32-34-40 6-46-16 16-28 12-46-14-36 4-46 14 18 16 4z"/></svg>
+    <svg class="bg__ink bg__ink--2" viewBox="0 0 200 200"><path d="M100 8l14 50 46-28-22 48 54 6-48 24 34 42-52-14 2 54-28-44-30 44 4-54-52 12 36-40-48-26 54-4-20-50 44 30z"/></svg>
+  </div>
+
+  <header class="hud">
+    <a class="hud__logo" href="#top" aria-label="Back to top">L<span>/</span>M</a>
+    <div class="hud__right">
+      <button class="theme-btn" type="button" aria-label="Change colour theme">
+        <span class="theme-btn__swatch" aria-hidden="true"></span>
+        <span class="theme-btn__label">Theme: <b>Blue</b></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== HERO / MAIN MENU ===== -->
+    <section class="hero" id="top">
+      <div class="hero__slash" aria-hidden="true"></div>
+      <div class="hero__title-wrap">
+        <p class="hero__tag"><span>Hello, I'm</span></p>
+        <h1 class="hero__title" data-text="LANA">LANA</h1>
+        <!-- EDIT ME: a short one-line tagline -->
+        <p class="hero__sub"><span>Developer · Maker · Placeholder tagline</span></p>
+      </div>
+
+      <nav class="menu" aria-label="Main menu">
+        <p class="menu__label" aria-hidden="true">Menu <em>select a command</em></p>
+        <ol class="menu__list">
+          <li><a class="menu__item" href="#about"><span class="menu__text">About Me</span><small>who I am</small></a></li>
+          <li><a class="menu__item" href="#projects"><span class="menu__text">Projects</span><small>things I've made</small></a></li>
+          <li><a class="menu__item" href="#skills"><span class="menu__text">Skills</span><small>my toolkit</small></a></li>
+          <li><a class="menu__item" href="#contact"><span class="menu__text">Contact</span><small>say hi</small></a></li>
+        </ol>
+      </nav>
+
+      <p class="hero__hint" aria-hidden="true"><kbd>↑</kbd><kbd>↓</kbd> Select <kbd>Enter</kbd> Confirm</p>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="panel panel--about" id="about" aria-labelledby="about-h">
+      <h2 class="banner" id="about-h"><span class="banner__num">01</span><span class="banner__text">About Me</span></h2>
+      <div class="about">
+        <div class="about__card">
+          <!-- EDIT ME: replace these paragraphs with your own bio -->
+          <p class="about__lead">Hi! I'm Lana. <mark>[Placeholder]</mark> Write one or two punchy sentences about who you are here.</p>
+          <p>Add a few more lines about what you study or work on, what you're curious about, and what you're looking for (internships, collaborations, new friends...).</p>
+          <p>Fun fact slot: a hobby, a favourite game, or something you're learning right now.</p>
+        </div>
+        <ul class="stats" aria-label="Quick facts">
+          <!-- EDIT ME: quick facts -->
+          <li><span>Based in</span><b>Your City</b></li>
+          <li><span>Currently</span><b>Studying / Working</b></li>
+          <li><span>Into</span><b>Code, Design, Games</b></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="panel panel--projects" id="projects" aria-labelledby="projects-h">
+      <h2 class="banner banner--alt" id="projects-h"><span class="banner__num">02</span><span class="banner__text">Projects</span></h2>
+      <!-- Projects are filled in from data/projects.js -->
+      <ul class="projects" id="project-list"></ul>
+      <noscript><p class="note">Turn on JavaScript to see the project list.</p></noscript>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="panel panel--skills" id="skills" aria-labelledby="skills-h">
+      <h2 class="banner" id="skills-h"><span class="banner__num">03</span><span class="banner__text">Skills</span></h2>
+      <!-- EDIT ME: your skills -->
+      <ul class="skills">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Git</li><li>Design</li><li>Placeholder</li>
+      </ul>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="panel panel--contact" id="contact" aria-labelledby="contact-h">
+      <h2 class="banner banner--alt" id="contact-h"><span class="banner__num">04</span><span class="banner__text">Contact</span></h2>
+      <p class="contact__intro">Want to work together or just say hi? Pick a channel.</p>
+      <!-- EDIT ME: your links. Delete any you don't want. -->
+      <ul class="contact">
+        <li><a class="contact__btn" href="https://github.com/lanamireille" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a class="contact__btn" href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a class="contact__btn" href="mailto:you@example.com">Email</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Lana · Made with HTML, CSS &amp; a lot of style</p>
+    <a href="#top" class="footer__top">Back to top ↑</a>
+  </footer>
+
+  <script src="data/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
