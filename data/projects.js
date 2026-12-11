@@ -27,7 +27,7 @@ window.PROJECTS = [
   },
   {
     title: "This Website",
-    blurb: "My personal site: a menu-style UI with bold angles and ink splashes, built with plain HTML, CSS and JS.",
+    blurb: "My personal site: an underwater, menu-style UI built with plain HTML, CSS and JS.",
     tags: ["HTML", "CSS", "JS"],
     link: "https://github.com/lanamireille/lanamireille.github.io"
   }
