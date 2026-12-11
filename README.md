@@ -16,6 +16,10 @@ Live at **https://lanamireille.github.io** once GitHub Pages is on.
 
 All colours are CSS variables at the top of `css/style.css` (the sea gradient, cyan, navy, pink and red). Change them there to recolour the whole site.
 
+## After changing CSS or JS
+
+Bump the `?v=2` number on the `<link>` and `<script>` tags in `index.html` (to `?v=3`, and so on). Browsers cache these files for a few minutes, and the new number makes them fetch the fresh copy right away.
+
 ## Preview locally
 
 Open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
